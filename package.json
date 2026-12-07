@@ -1,0 +1,26 @@
+{
+  "name": "parametric-cad-dxf-stl-cnc-quoter-starter",
+  "version": "1.0.0",
+  "description": "Zero-dependency JavaScript/TypeScript parametric CAD geometry & instant CNC / laser-cutting / 3D-printing BOM quoter (.DXF, .STL, 1:1 mm .SVG).",
+  "type": "module",
+  "main": "src/svgPlatePreview.mjs",
+  "scripts": {
+    "demo": "node examples/preview-bracket.mjs",
+    "test": "node --test test/preview.test.mjs"
+  },
+  "keywords": [
+    "cad",
+    "dxf",
+    "stl",
+    "svg",
+    "cnc",
+    "laser-cutting",
+    "3d-printing",
+    "parametric-design",
+    "manufacturing",
+    "shopify",
+    "javascript",
+    "typescript"
+  ],
+  "license": "MIT"
+}
