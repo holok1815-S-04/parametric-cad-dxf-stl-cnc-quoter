@@ -1,7 +1,7 @@
 # Parametric 3D CAD (`.DXF` / `.STL` / `.SVG`) & Instant CNC Quoter Engine
 
 [![Live 3D Interactive Demo](https://img.shields.io/badge/Live_3D_Demo-Try_in_Browser-10b981?style=for-the-badge)](https://holok1815-s-04.github.io/engineering-demos/#cad)
-[![Get Full Commercial Engine on Gumroad](https://img.shields.io/badge/Gumroad-Get_Full_Commercial_Engine_($79)-ff90e8?style=for-the-badge)](https://holok.gumroad.com/l/zgzmw)
+[![Get Full Commercial Engine on Gumroad](https://img.shields.io/badge/Gumroad-Get_Full_Commercial_Engine_($39)-ff90e8?style=for-the-badge)](https://holok.gumroad.com/l/zgzmw)
 
 Zero-dependency JavaScript/TypeScript **parametric fabrication & instant BOM quoting engine** built for **custom CNC machining job shops, fiber/CO2 laser cutting storefronts (SendCutSend-style configurators), 3D-printing portals, and Shopify / WooCommerce custom part builders**.
 
