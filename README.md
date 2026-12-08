@@ -67,3 +67,9 @@ npm run demo
 
 - **[OpenAPI 3.0 to Model Context Protocol (MCP) Server Compiler](https://holok.gumroad.com/l/eakxjv)** — Turn any REST OpenAPI spec into a standalone JSON-RPC 2.0 MCP server for Claude, Cursor, Gemini, and Antigravity.
 - **[Apify Store Commercial Scrapers & Monitors](https://apify.com/fluffy_propeller)** — Automated Shopify competitor price/stock monitors, B2B e-commerce lead scrapers, and WCAG 2.2 AA compliance scanners.
+
+---
+
+## 🇯🇵 日本語版パッケージ（BOOTH公式ショップ · 日本円決済対応）
+日本語導入ドキュメント（README_JA.md）同梱の商用利用可能フルパッケージは **BOOTH** でもお求めいただけます：
+👉 **[【商用可】3D CAD / DXFレーザー加工・STL 自動見積もりWebウィジェット v2.0 (¥2,980 JPY)](https://holok-dev.booth.pm/items/9329031)**
